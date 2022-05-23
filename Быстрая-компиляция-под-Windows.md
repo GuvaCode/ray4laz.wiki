@@ -1,6 +1,6 @@
 ### Самый простой способ скомпилировать RayLib под windows.
 
-Скачайте [w64devkit](https://github.com/skeeto/w64devkit/releases) а также сам [raylib](https://github.com/skeeto/w64devkit/releases).
+Скачайте [w64devkit](https://github.com/skeeto/w64devkit/releases) а также сам [raylib](https://github.com/raysan5/raylib/archive/refs/heads/master.zip).
 
 Запустите w64devkit.exe и переходите в папку raylib/scr командой CD.
 
@@ -9,7 +9,7 @@
 `cd C:/raylib-master/src` 
 _не забывайте менять слеш как Unix системах._
 
-У меня не студии и всяких win sdk - зануляю файл ресурсов
+У меня нет студии и всяких win sdk - зануляю файл ресурсов
 
 `echo> raylib.dll.rc.data &&
  echo> raylib.rc.data`
